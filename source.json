@@ -1,0 +1,22 @@
+{
+  "name": "Global · ONI BOM forecast",
+  "hosts": [
+    "www.bom.gov.au"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_oni_bom_forecast",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_CLIMATE_ONI_FORECAST.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
